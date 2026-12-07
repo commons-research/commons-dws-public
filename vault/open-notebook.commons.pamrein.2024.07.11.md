@@ -28,4 +28,4 @@ I used the command: 'micromamba install -c conda-forge bioconda::snakemake'
 
 
 ## Keywords
-[[expanded_np_chemspace.abbreviations.md]]
+[[expanded-np-chemspace.abbreviations]]

@@ -27,4 +27,4 @@ Todo: how many entries exist in the parquet files and how many in the db. (full?
 
 
 ## Keywords
-[[expanded_np_chemspace.abbreviations.md]]
+[[expanded-np-chemspace.abbreviations]]

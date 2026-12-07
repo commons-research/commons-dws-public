@@ -81,4 +81,4 @@ from: 2938937046
 to:   2955526557
 
 ## Keywords
-[[expanded_np_chemspace.abbreviations.md]]
+[[expanded-np-chemspace.abbreviations]]

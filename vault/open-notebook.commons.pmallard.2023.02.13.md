@@ -231,7 +231,7 @@ Dedekind Numbers
 ## Done
 ### Send DBGI 22nd program
 
-Working on [[communication.meetings.2023.02.22.program]] and 
+Working on [[meetings.2023.02.22.program]] and 
 ### Send MAPP Activity report
 
 ## Notes

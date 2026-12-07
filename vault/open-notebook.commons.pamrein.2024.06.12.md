@@ -27,4 +27,4 @@ Stupid... I provided a file with all the rules. So all the information comes fro
 
 
 ## Keywords
-[[expanded_np_chemspace.abbreviations.md]]
+[[expanded-np-chemspace.abbreviations]]

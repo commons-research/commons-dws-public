@@ -29,4 +29,4 @@ I am looking for parallising this step, which can be maybe possible with "use_le
 
 
 ## Keywords
-[[expanded_np_chemspace.abbreviations.md]]
+[[expanded-np-chemspace.abbreviations]]

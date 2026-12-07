@@ -46,4 +46,4 @@ Look up, how to predict SMILES....
 
 
 ## Keywords
-[[expanded_np_chemspace.abbreviations.md]]
+[[expanded-np-chemspace.abbreviations]]

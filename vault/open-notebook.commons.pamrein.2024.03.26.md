@@ -48,4 +48,4 @@ Use the help page for navigation.
 
 
 ## Keywords
-[[expanded_np_chemspace.abbreviations.md]]
+[[expanded-np-chemspace.abbreviations]]

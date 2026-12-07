@@ -109,7 +109,7 @@ Synopsis at https://mypads2.framapad.org/mypads/?/mypads/group/osnpr-2739qh9rj/p
 - [x] Draft a Synopsis
 [[viewpoint.synopsis]]
 - [x] Mail for additional 
-[[viewpoint.communication.emails.coauthors.md]]
+[[viewpoint.communication.emails.coauthors]]
 - [x] Mail to possible coauthors
 Draft at [[viewpoint.communication.emails.coauthors]].  
 ~~To discuss with Adriano before sending.~~

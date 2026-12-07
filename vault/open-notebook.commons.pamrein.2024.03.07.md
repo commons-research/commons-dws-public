@@ -28,4 +28,4 @@ It can generates HTML sites, which can be used for publishing.
 I like to make a LOTUS module, for my code stuff. It works, but my 209 lines of code are not easly readable anymore. 
 
 ## Keywords
-[[expanded_np_chemspace.abbreviations.md]]
+[[expanded-np-chemspace.abbreviations]]

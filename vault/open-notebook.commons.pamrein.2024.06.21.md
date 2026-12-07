@@ -96,4 +96,4 @@ we can see, that It can takes at least 25 min for searching for a specific ID. T
 
 
 ## Keywords
-[[expanded_np_chemspace.abbreviations.md]]
+[[expanded-np-chemspace.abbreviations]]

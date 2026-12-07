@@ -34,7 +34,7 @@ mapp_01_39_x
 
 ### Updating DBGI program
 
-[[communication.meetings.2023.02.22.program]]
+[[meetings.2023.02.22.program]]
 
 ## Paused
 

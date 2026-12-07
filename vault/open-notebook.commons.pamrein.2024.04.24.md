@@ -37,4 +37,4 @@ parsen: analysieren, bzw. in Teile zerlegen
 
 
 ## Keywords
-[[expanded_np_chemspace.abbreviations.md]]
+[[expanded-np-chemspace.abbreviations]]

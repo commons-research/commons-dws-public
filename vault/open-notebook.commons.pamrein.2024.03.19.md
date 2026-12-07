@@ -39,4 +39,4 @@ One solution could be change to pandas, but I like to do it with polars.
 
 
 ## Keywords
-[[expanded_np_chemspace.abbreviations.md]]
+[[expanded-np-chemspace.abbreviations]]

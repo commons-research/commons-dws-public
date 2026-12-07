@@ -27,4 +27,4 @@ Today I started to run the different rulesets with pickaxe and tried to compare 
 
 
 ## Keywords
-[[expanded_np_chemspace.abbreviations.md]]
+[[expanded-np-chemspace.abbreviations]]

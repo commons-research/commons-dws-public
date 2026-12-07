@@ -31,4 +31,4 @@ If the targets are a subclass of the inputdata, the targets will not be written 
 
 
 ## Keywords
-[[expanded_np_chemspace.abbreviations.md]]
+[[expanded-np-chemspace.abbreviations]]

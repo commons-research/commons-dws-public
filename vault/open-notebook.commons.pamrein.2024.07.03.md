@@ -30,4 +30,4 @@ Just to understand the basics is hard... (https://console.neo4j.io/)
 
 
 ## Keywords
-[[expanded_np_chemspace.abbreviations.md]]
+[[expanded-np-chemspace.abbreviations]]

@@ -39,4 +39,4 @@ To get access to the BNICE database, you have to sign up. This you can only do, 
 
 
 ## Keywords
-[[expanded_np_chemspace.abbreviations.md]]
+[[expanded-np-chemspace.abbreviations]]

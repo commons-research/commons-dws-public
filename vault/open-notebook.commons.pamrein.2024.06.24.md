@@ -34,4 +34,4 @@ Because of this error, the memory and cpu was increased to cpus-per-task=10 and 
 
 
 ## Keywords
-[[expanded_np_chemspace.abbreviations.md]]
+[[expanded-np-chemspace.abbreviations]]

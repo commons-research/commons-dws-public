@@ -27,4 +27,4 @@ EC-Number: classification of enzym reactions. If different enzymes make the same
 
 
 ## Keywords
-[[expanded_np_chemspace.abbreviations.md]]
+[[expanded-np-chemspace.abbreviations]]

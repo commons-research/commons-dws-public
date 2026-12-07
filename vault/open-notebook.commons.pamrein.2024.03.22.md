@@ -36,4 +36,4 @@ I also don't understand exactly how it works with sphynx <https://www.sphinx-doc
 
 
 ## Keywords
-[[expanded_np_chemspace.abbreviations.md]]
+[[expanded-np-chemspace.abbreviations]]

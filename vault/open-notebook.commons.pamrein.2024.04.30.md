@@ -51,4 +51,4 @@ cfm is a module to transfer SMILES into a spectra file.
 
 
 ## Keywords
-[[expanded_np_chemspace.abbreviations.md]]
+[[expanded-np-chemspace.abbreviations]]

@@ -41,4 +41,4 @@ lxml: it is a tool to handle html and xml in python. It is used to parse and man
 
 
 ## Keywords
-[[expanded_np_chemspace.abbreviations.md]]
+[[expanded-np-chemspace.abbreviations]]

@@ -43,4 +43,4 @@ I will also change the strategy, how to collect the samples. It would just take 
 
 
 ## Keywords
-[[expanded_np_chemspace.abbreviations.md]]
+[[expanded-np-chemspace.abbreviations]]

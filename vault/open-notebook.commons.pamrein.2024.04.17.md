@@ -93,4 +93,4 @@ Brenda & metacyc & Kegg: 3002
 
 
 ## Keywords
-[[expanded_np_chemspace.abbreviations.md]]
+[[expanded-np-chemspace.abbreviations]]

@@ -36,4 +36,4 @@ relational database (RDBMS), specifically MySQL (we later switched to Postgres).
 
 
 ## Keywords
-[[expanded_np_chemspace.abbreviations.md]]
+[[expanded-np-chemspace.abbreviations]]

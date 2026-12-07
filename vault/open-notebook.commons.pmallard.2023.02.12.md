@@ -22,7 +22,7 @@ Today is 2023.02.12
 
 ### Program 22nd DBGI
 
-Working at [[communication.meetings.2023.02.22.program]]
+Working at [[meetings.2023.02.22.program]]
 
 ### Peeking into Quarto
 https://quarto.org/

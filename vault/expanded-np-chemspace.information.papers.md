@@ -120,4 +120,4 @@ DOI: 10.1002/biot.202000605
 
 
 
-[[expanded_np_chemspace.abbreviations.md]]
+[[expanded-np-chemspace.abbreviations]]

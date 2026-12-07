@@ -47,4 +47,4 @@ Filename: reactions_1_generalized_230106_frozen_metadata_for_MINES_split_14.csv_
 
 
 ## Keywords
-[[expanded_np_chemspace.abbreviations.md]]
+[[expanded-np-chemspace.abbreviations]]

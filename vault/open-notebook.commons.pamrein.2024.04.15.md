@@ -30,4 +30,4 @@ pycirclize : Package for circular diagram generation in Python. Marco likes to h
 
 
 ## Keywords
-[[expanded_np_chemspace.abbreviations.md]]
+[[expanded-np-chemspace.abbreviations]]

@@ -27,4 +27,4 @@ The last file now started to run. The file n41 from the n45 folder runned for ov
 
 
 ## Keywords
-[[expanded_np_chemspace.abbreviations.md]]
+[[expanded-np-chemspace.abbreviations]]

@@ -39,4 +39,4 @@ So the final dataframe should have added columns with the rules and the produced
 
 
 ## Keywords
-[[expanded_np_chemspace.abbreviations.md]]
+[[expanded-np-chemspace.abbreviations]]

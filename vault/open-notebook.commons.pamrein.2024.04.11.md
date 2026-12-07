@@ -32,4 +32,4 @@ feasibility filter had some problems. He couldn't find any possible reaction, wh
 
 
 ## Keywords
-[[expanded_np_chemspace.abbreviations.md]]
+[[expanded-np-chemspace.abbreviations]]

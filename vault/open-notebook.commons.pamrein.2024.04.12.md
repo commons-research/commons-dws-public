@@ -41,4 +41,4 @@ The reinstalling process is still going on.
 
 
 ## Keywords
-[[expanded_np_chemspace.abbreviations.md]]
+[[expanded-np-chemspace.abbreviations]]

@@ -65,4 +65,4 @@ Attention: It also exist 'pyinquirer` which is not the same!
 
 
 ## Keywords
-[[expanded_np_chemspace.abbreviations.md]]
+[[expanded-np-chemspace.abbreviations]]

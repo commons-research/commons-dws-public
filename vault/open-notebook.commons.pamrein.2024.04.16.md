@@ -36,4 +36,4 @@ the loaded rules in pickaxe is the generalized_rules (./MINE-Database/mine_datab
 
 
 ## Keywords
-[[expanded_np_chemspace.abbreviations.md]]
+[[expanded-np-chemspace.abbreviations]]
